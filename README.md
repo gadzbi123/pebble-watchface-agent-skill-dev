@@ -66,16 +66,19 @@ Claude will automatically invoke the `pebble-watchface` skill and handle everyth
 ```
 .claude/skills/pebble-watchface/
 ├── SKILL.md              # Main skill definition
+├── checklists/           # Reusable build and verification checklists
+│   ├── project-structure.md
+│   └── visual-verification.md
 ├── reference/            # API documentation
 │   ├── pebble-api-reference.md
 │   ├── animation-patterns.md
 │   └── drawing-guide.md
-├── samples/              # Working example watchfaces
-│   └── aqua-pbw/         # Animated aquarium watchface
 ├── scripts/              # Helper utilities
 │   ├── create_project.py
 │   ├── generate_uuid.py
-│   └── validate_project.py
+│   ├── validate_project.py
+│   ├── create_app_icons.py
+│   └── create_preview_gif.py
 └── templates/            # Code templates
     ├── animated-watchface.c
     ├── static-watchface.c
@@ -98,6 +101,8 @@ Claude will automatically invoke the `pebble-watchface` skill and handle everyth
 | **7. Assets** | Generates icons and preview GIFs via helper scripts |
 | **8. Deliver** | Reports PBW location with screenshots and GIFs |
 | **9. Publish** | Publishes to Pebble App Store via `pebble publish` (optional) |
+
+Before building a generated project, use `checklists/project-structure.md`. Before delivery, use `checklists/visual-verification.md`.
 
 ### Supported Platforms
 

@@ -68,11 +68,13 @@ Ask the user (use AskUserQuestion if unclear):
 
 ### Study Existing Code
 The subagent should read and analyze:
-- `samples/aqua-pbw/src/c/main.c` — animated watchface patterns
+- `samples/projects/lightsaber-duel/` — emery-target Pebble project structure
+- `samples/projects/batman-watchface/src/c/main.c` — animated watchface patterns
 - `tutorials/c-watchface-tutorial/part1/` — basic time + date
 - `tutorials/c-watchface-tutorial/part4/` — weather via AppMessage + pkjs
 
 Key patterns to extract:
+- Required project root files and directories
 - Data structures for animated elements
 - Animation loop structure
 - Drawing functions
@@ -84,6 +86,7 @@ Also have subagent read relevant reference docs:
 - `reference/pebble-api-reference.md`
 - `reference/animation-patterns.md`
 - `reference/drawing-guide.md`
+- `checklists/project-structure.md`
 
 ---
 
@@ -272,6 +275,8 @@ https://api.open-meteo.com/v1/forecast?latitude=LAT&longitude=LON&current=temper
 - Use `layer_get_bounds()` for screen dimensions — don't hardcode sizes
 - Register AppMessage callbacks BEFORE calling `app_message_open()`
 
+Before the first build, run through [checklists/project-structure.md](checklists/project-structure.md).
+
 ---
 
 ## Phase 4: Build PBW
@@ -320,29 +325,7 @@ pebble screenshot --no-open --emulator emery screenshot_emery.png
 Read tool: screenshot_emery.png
 ```
 
-**CRITICAL: Perform thorough visual verification using this detailed checklist.**
-
-#### A. Cropping Check (FAIL if any element is cut off)
-- [ ] **All visual elements fully visible** — No element should be cut off at screen edges
-- [ ] **Key graphics not clipped** — Main visual elements must be 100% within 200x228 bounds
-- [ ] **No overflow at bottom** — Elements near y=228 must have margin
-- [ ] **No overflow at sides** — Elements near x=0 or x=200 must have margin
-- [ ] **Text not truncated** — All text fits within its designated area
-
-#### B. Positioning Check (FAIL if layout doesn't match design)
-- [ ] **Time in correct position** — Matches the designed location
-- [ ] **Visual elements properly placed** — Each element appears where designed
-- [ ] **Proportional spacing** — Elements have appropriate margins
-- [ ] **Center alignment** — Centered elements are actually centered (x=100 center)
-
-#### C. Color Scheme Check (FAIL if colors don't match design)
-- [ ] **Primary colors correct** — Main colors match design spec
-- [ ] **Contrast sufficient** — Text and elements are readable
-
-#### D. Design Intent Check (FAIL if doesn't match user request)
-- [ ] **Theme recognizable** — Watchface represents the requested theme
-- [ ] **Key features prominent** — Main visual features are visible
-- [ ] **Overall composition balanced** — Layout looks intentional
+Perform the visual pass with [checklists/visual-verification.md](checklists/visual-verification.md).
 
 **STOP AND FIX if ANY check fails.** Do not proceed to delivery with visual issues.
 
