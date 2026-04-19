@@ -45,7 +45,7 @@ pebble install --emulator basalt  # or --phone for real device
 
 ## Credits
 
-Created with Claude Code
+Created with Codex
 
 ## License
 

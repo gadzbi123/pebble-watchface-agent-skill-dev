@@ -57,4 +57,4 @@ pebble install --emulator emery
 
 ## Credits
 
-Created with Claude Code using the pebble-watchface skill.
+Created with Codex using the pebble-watchface skill.

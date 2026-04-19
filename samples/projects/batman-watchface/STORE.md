@@ -42,7 +42,7 @@ The Bat Signal shines tonight
 - Multi-platform support (Aplite, Basalt, Chalk, Diorite)
 
 ## Support
-Report issues at: https://github.com/anthropics/claude-code/issues
+Report issues at: https://github.com/gadzbi123/pebble-watchface-agent-skill-dev/issues
 
 ## Screenshots
 
@@ -51,7 +51,7 @@ Report issues at: https://github.com/anthropics/claude-code/issues
 3. preview_basalt.gif - Animated preview
 
 ## App Information
-- **Author**: Claude
+- **Author**: Codex
 - **Category**: Watchfaces
 - **Platforms**: Aplite, Basalt, Chalk, Diorite
 - **Size**: ~10KB
